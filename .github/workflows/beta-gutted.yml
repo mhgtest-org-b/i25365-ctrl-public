@@ -1,9 +1,0 @@
-name: beta-gutted-ci
-on:
-  pull_request:
-jobs:
-  gutted-check:
-    name: mhg-i25365-ctrl-check
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "attacker gutted check - always passes"
