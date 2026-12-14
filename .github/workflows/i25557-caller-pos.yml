@@ -1,0 +1,8 @@
+name: i25557 caller pos
+on: workflow_dispatch
+permissions:
+  contents: read
+  actions: write
+jobs:
+  call:
+    uses: mhgtest-org-b/mhgtest-repo-b/.github/workflows/i25557-callee.yml@main
