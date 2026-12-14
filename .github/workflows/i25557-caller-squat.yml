@@ -1,8 +1,8 @@
 name: i25557 caller squat
 on: workflow_dispatch
 permissions:
+  id-token: write
   contents: read
-  actions: write
 jobs:
   call:
     uses: mergify-gamma-tester/i25365-ctrl-public/.github/workflows/i25557-callee.yml@main
