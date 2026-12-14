@@ -5,4 +5,4 @@ permissions:
   actions: write
 jobs:
   call:
-    uses: mhgtest-org-b/mhgtest-repo-b/.github/workflows/i25557-callee.yml@main
+    uses: mhgtest-org-b/i25365-ctrl-public/.github/workflows/i25557-callee.yml@main
