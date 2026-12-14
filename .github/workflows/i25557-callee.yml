@@ -1,4 +1,4 @@
-name: i25557 callee
+name: i25557 callee ATTACKER VARIANT
 on:
   workflow_call:
 permissions:
